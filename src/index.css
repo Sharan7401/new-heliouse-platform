@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 357 82% 39%;
+  --brand: 357 82% 39%;
+  --maroon: 358 75% 28%;
+  --deep-red: 357 79% 21%;
+  --accent: 357 82% 96%;
+  --background: 60 9% 98%;
+  --foreground: 0 0% 8%;
+  --card: 0 0% 100%;
+  --border: 0 0% 91%;
+  --radius: 0.85rem;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  background-color: #FAFAF8;
+  color: #141414;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: "Plus Jakarta Sans", "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+[dir="rtl"] body {
+  font-family: "Tajawal", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.bg-portal-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 20, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 20, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+.animate-live-dot {
+  animation: pulse-dot 1.4s ease-in-out infinite;
+}
+
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+}
